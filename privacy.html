@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — Plug-in Garage</title><style>
+  :root { color-scheme: dark; }
+  body { margin:0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background:#0a0a0b; color:#dcdce0; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 17px; margin: 30px 0 8px; color:#fff; }
+  p, li, td, th { color:#b4b4bc; }
+  table { width:100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+  th, td { text-align:left; padding: 8px 10px; border-bottom: 1px solid #1d1d22; vertical-align: top; }
+  th { color:#8b8b95; }
+  code { background:#16161a; padding:1px 5px; border-radius:4px; }
+  a { color:#45b8fa; }
+  .back { font-size: 13px; margin-bottom: 26px; display:block; }
+</style></head>
+<body><main>
+<a class="back" href="index.html">← Plug-in Garage</a>
+<h1>Privacy Policy</h1>
+<p><strong>Last updated:</strong> 28 December 2026</p>
+<p><strong>Applies to:</strong> the "Plug-in Garage" iOS app ("the app")</p>
+<p><strong>Version note:</strong> This policy describes the updated protections and optional features in version 4.0.2 and version 4.0.3 when available. Older app versions may retain local diagnostic or widget data differently and may not offer all features described; update when available for the latest protections.</p>
+<h2>The short version</h2>
+<p>The app talks directly to your vehicle manufacturer's cloud service using the account you already have.</p>
+<p><strong>We do not operate a server, we do not receive your vehicle or sign-in data, and we cannot see your vehicle.</strong></p>
+<h2>What the app handles, and where it goes</h2>
+<table>
+<tr><th>Data</th><th>Where it goes</th><th>Do we receive it?</th></tr>
+<tr><td>Your Uconnect email and password</td><td>Sent directly from your device to Stellantis' sign-in service (<code>login-us.jeep.com</code>) over HTTPS</td><td><strong>No.</strong> Never transmitted to us or stored by Plug-in Garage. You may choose to save or autofill it in Apple Passwords, which is system-managed.</td></tr>
+<tr><td>Access tokens issued after sign-in</td><td>Stored together with provider-issued device-binding identifiers in the device-only iOS Keychain</td><td><strong>No</strong></td></tr>
+<tr><td>Vehicle data (charge, fuel, tyres, trips, location)</td><td>Retrieved directly from Stellantis' API and displayed on your device</td><td><strong>No.</strong> Not uploaded anywhere</td></tr>
+<tr><td>Vehicle location</td><td>Retrieved from Stellantis and displayed using Apple Maps; Apple location services may process the coordinates to display a map or resolve an address</td><td><strong>No.</strong> Not received or stored by the developer</td></tr>
+</table>
+<p>The app contains <strong>no analytics, no advertising SDKs, no crash reporting SDKs, and no third-party trackers.</strong></p>
+<h2>Optional tips (4.0.3 and later)</h2>
+<p>The optional one-time tip jar uses Apple StoreKit. Every app feature remains free and tips unlock nothing. Apple processes the payment, manages purchases and refunds under its own privacy policy. Plug-in Garage does not collect or retain payment details, Apple account credentials, receipts or purchase history. The developer may receive Apple's standard sales and financial reports; vehicle credentials, vehicle data, trip history and location are not included in tip transactions.</p>
+<h2>Multiple vehicles and distance units (4.0.3 and later)</h2>
+<p>Plug-in Garage obtains your account's vehicle list from Stellantis; live vehicle requests use the selected vehicle. The app remembers the selected vehicle through an account-specific one-way digest stored locally. The widget shows a masked vehicle identifier and clears previous readings when changing vehicles. Your choice of miles or kilometers is stored on-device and is not transmitted to the developer. Phone-motion trips, expenses and reminders remain separated by account, not assumed to identify the vehicle driven.</p>
+<h2>Sample data</h2>
+<p>The app offers a "Preview with sample data" mode. Everything shown in that mode is fabricated and marked as sample data. It does not contact the vehicle service; Apple Maps may load map imagery.</p>
+<h2>Optional app lock</h2>
+<p>Version 4.0.2 offers optional Apple device authentication (Face ID, Touch ID or device passcode) when reopening the app. Plug-in Garage does not receive biometric data. Home Screen widgets remain visible, and live vehicle commands require separate confirmation. Apple Passwords is optional and managed by iOS, not by Plug-in Garage.</p>
+<h2>Local diagnostics and widgets</h2>
+<p>Session diagnostics contain only non-sensitive event labels in memory. A reconnect screen may display a short reference identifying the failed connection stage, not an account identifier, raw response or credential. An account-scoped, device-protected activity history stores only coarse event types and times (up to 100 recent events, seven days, pruned when accessed); it is deleted at sign-out. Expense and reminder drafts are device-protected, account-scoped, excluded from backup and removable in their editors. Widgets contain a minimal local snapshot without precise addresses; public widgets open the app for explicit confirmation before commands. Vehicle-status caches are cleared on sign-out.</p>
+<h2>Optional Auto Trips and local ownership records</h2>
+<p>When enabled, Auto Trips uses iOS Motion &amp; Fitness activity to detect vehicle-like travel and estimate the start, end and duration of trips. Recent iOS motion history can be checked when the app resumes after suspension. This feature does not collect GPS routes, determine whose vehicle you were in, or verify mileage. You can turn detection off, end a recording or delete individual trips. Notes, tags, expenses and service reminders remain on the device. New ownership records are separated by account; unassigned older records are retained rather than exposed to another account. CSV files are exported only to destinations you choose; the developer receives none of these records.</p>
+<h2>Notifications</h2>
+<p>Command-result and optional service-reminder notifications are generated locally on your device. There is no push server, so nothing leaves your phone to produce them.</p>
+<h2>Data retention and deletion</h2>
+<ul>
+<li>Signing out deletes stored session credentials, provider-issued device-binding identifiers and PIN from the Keychain, clears vehicle-status caches and stops optional trip detection. Locally saved ownership records remain isolated by account.</li>
+<li>Delete local trip and expense records individually or delete the app to remove its local data. Files you explicitly exported remain at the destinations you chose.</li>
+<li>Your vehicle account itself is held by Stellantis; deleting data in this app does not close that account.</li>
+</ul>
+<h2>Children</h2>
+<p>The app is not directed at children under 13 and collects no personal information.</p>
+<h2>Changes</h2>
+<p>If the app ever adds a server component, this policy will be updated before that version ships, and the change</p>
+<p>will be stated in the App Store release notes.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <strong>patelbot1512@gmail.com</strong></p>
+<h2>Trademarks</h2>
+<p>Not affiliated with, endorsed by, or sponsored by Stellantis. "Jeep", "Uconnect" and related marks are the</p>
+<p>property of their respective owners. This app uses the account and connected-services subscription you</p>
+<p>already have with your vehicle manufacturer.</p>
+</main></body></html>
